@@ -1,0 +1,9 @@
+.btn{
+    background-color: black;
+    color:white;
+    padding: 10px 20px;
+    margin:5px;
+    border-radius: 10px;
+    width:fit-content;
+    font-family: sans-serif;
+}
